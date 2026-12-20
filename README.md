@@ -141,12 +141,12 @@ MediSalesIQ/
 **Step 1:** Clone the repository.
 
 ```bash
-git clone https://github.com/anishujama/Sales-analysis.git
+git clone https://github.com/anishujama/MediSalesIQ
 ```
 
 **Step 2:** Open MySQL Workbench.
 
-**Step 3:** Import and execute `tata1mg_db.sql` to create the database and populate the tables.
+**Step 3:** Import and execute `dataset.sql` to create the database and populate the tables.
 
 **Step 4:** Select the database.
 
