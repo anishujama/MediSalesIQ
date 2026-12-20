@@ -129,7 +129,7 @@ This project demonstrates practical applications of advanced SQL concepts:
 ```text
 MediSalesIQ/
 │
-├── Heakth Care Analysis/
+├── Health Care Analysis/
 │   ├── dataset.sql
 │   └── query.sql
 │
@@ -141,7 +141,7 @@ MediSalesIQ/
 **Step 1:** Clone the repository.
 
 ```bash
-git clone https://github.com/anishujama/MediSalesIQ
+git clone https://github.com/anishujama/MediSalesIQ.git
 ```
 
 **Step 2:** Open MySQL Workbench.
